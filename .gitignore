@@ -1,0 +1,10 @@
+# Django
+*.pyc
+__pycache__/
+/mysite/migrations/
+
+# Static files
+/.env
+venv
+.env
+# Media filesdb.sqlite3 
